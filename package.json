@@ -52,7 +52,7 @@
     "autoprefixer": "^10.4.20",
     "cross-env": "^7.0.3",
     "deepmerge": "^4.3.1",
-    "esbuild": "^0.25.0",
+    "esbuild": "^0.25.1",
     "eslint": "^9.20.1",
     "eslint-config-airbnb-typescript": "18.0.0",
     "eslint-config-prettier": "^10.0.1",
@@ -68,7 +68,7 @@
     "globals": "^15.14.0",
     "husky": "^9.1.4",
     "lint-staged": "^15.2.7",
-    "postcss": "^8.5.2",
+    "postcss": "^8.5.10",
     "postcss-load-config": "^6.0.1",
     "prettier": "^3.3.3",
     "rimraf": "^6.0.1",
@@ -78,7 +78,7 @@
     "turbo": "^2.4.2",
     "typescript": "5.8.1-rc",
     "typescript-eslint": "^8.20.0",
-    "vite": "6.1.0"
+    "vite": "6.4.2"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx,json}": [
